@@ -1,0 +1,3 @@
+com\example\tests\e2e\SmokeE2E.class
+com\example\tests\integration\HealthcheckIT.class
+com\example\tests\unit\PriceCalculatorTest.class
